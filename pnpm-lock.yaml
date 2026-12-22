@@ -34,7 +34,7 @@ importers:
         version: 3.2.1
       socket.io-client:
         specifier: ^4.7.5
-        version: 4.8.3
+        version: 4.8.3(supports-color@10.2.2)
       svelte-highlight:
         specifier: ^7.9.0
         version: 7.9.0
@@ -1497,8 +1497,8 @@ packages:
   grid-index@1.1.0:
     resolution: {integrity: sha512-HZRwumpOGUrHyxO5bqKZL0B0GlUpwtCAzZ42sgxUPniu33R1LSFH5yrIcBCHjkctCAh3mtWKcKd9J4vDDdeVHA==}
 
-  handlebars@4.7.8:
-    resolution: {integrity: sha512-vafaFqs8MZkRrSX7sFVUdo3ap/eNiLnb4IakshzvP56X5Nr1iGKAIqdX6tMlm6HcNRIkr6AxO5jFEoJzzpT8aQ==}
+  handlebars@4.7.10:
+    resolution: {integrity: sha512-P5VJMVM7qgBn6vjXMw8WG9uVI+ncf2pi72j4de4yz5ZULLj2RGqLYaKOYGsgyrViQ0tePOVlN1tDCCXXtFqXKg==}
     engines: {node: '>=0.4.7'}
     hasBin: true
 
@@ -1729,7 +1729,6 @@ packages:
 
   oregondsp@1.3.1:
     resolution: {integrity: sha512-kLTDsr/xqecOJe3cRNz0R/N3mrgWCBbShnA+4C30lXVl5DPhIVU+W8XQFRJ2U9nPbTm6ay7e+oh/gYN/NNo60A==}
-    bundledDependencies: []
 
   pako@1.0.11:
     resolution: {integrity: sha512-4hLB8Py4zZce5s4yd9XzopqwVv/yGNhV1Bl8NTmCq1763HeK2+EwVTv+leGeL13Dnh2wfbqowVPXCIO0z4taYw==}
@@ -3622,9 +3621,11 @@ snapshots:
 
   d3-voronoi@1.1.2: {}
 
-  debug@4.4.3:
+  debug@4.4.3(supports-color@10.2.2):
     dependencies:
       ms: 2.1.3
+    optionalDependencies:
+      supports-color: 10.2.2
 
   deep-equal@1.1.2:
     dependencies:
@@ -3665,10 +3666,10 @@ snapshots:
 
   earcut@3.0.2: {}
 
-  engine.io-client@6.6.4:
+  engine.io-client@6.6.4(supports-color@10.2.2):
     dependencies:
       '@socket.io/component-emitter': 3.1.2
-      debug: 4.4.3
+      debug: 4.4.3(supports-color@10.2.2)
       engine.io-parser: 5.2.3
       ws: 8.18.3
       xmlhttprequest-ssl: 2.1.2
@@ -3786,7 +3787,7 @@ snapshots:
 
   grid-index@1.1.0: {}
 
-  handlebars@4.7.8:
+  handlebars@4.7.10:
     dependencies:
       minimist: 1.2.8
       neo-async: 2.6.2
@@ -4155,7 +4156,7 @@ snapshots:
       d3-time: 3.1.0
       d3-time-format: 4.1.0
       d3-transition: 3.0.1(d3-selection@3.0.0)
-      handlebars: 4.7.8
+      handlebars: 4.7.10
       jszip: 3.10.1
       leaflet: 1.9.4
       luxon: 3.7.2
@@ -4224,21 +4225,21 @@ snapshots:
 
   skmeans@0.9.7: {}
 
-  socket.io-client@4.8.3:
+  socket.io-client@4.8.3(supports-color@10.2.2):
     dependencies:
       '@socket.io/component-emitter': 3.1.2
-      debug: 4.4.3
-      engine.io-client: 6.6.4
-      socket.io-parser: 4.2.5
+      debug: 4.4.3(supports-color@10.2.2)
+      engine.io-client: 6.6.4(supports-color@10.2.2)
+      socket.io-parser: 4.2.5(supports-color@10.2.2)
     transitivePeerDependencies:
       - bufferutil
       - supports-color
       - utf-8-validate
 
-  socket.io-parser@4.2.5:
+  socket.io-parser@4.2.5(supports-color@10.2.2):
     dependencies:
       '@socket.io/component-emitter': 3.1.2
-      debug: 4.4.3
+      debug: 4.4.3(supports-color@10.2.2)
     transitivePeerDependencies:
       - supports-color
 
